@@ -32,7 +32,11 @@ author_profile: true
 
 ## 🎯 **IELTS Score**
 
-- **Overall**: 8.0  
+- **Latest: Overall 8.0**  
+  **Listening**: 9.0, **Reading**: 8.5, **Writing**: 7.5, **Speaking**: 7.5  
+  *Test Date*: 15-Dec-2026, *Test Type*: IELTS Academic
+
+- **Previous: Overall 8.0**  
   **Listening**: 8.5, **Reading**: 8.5, **Writing**: 7.5, **Speaking**: 8.0  
   *Test Date*: 15-Sep-2024, *Test Type*: IELTS Academic
 

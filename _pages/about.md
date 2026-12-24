@@ -20,7 +20,7 @@ Alongside this, I do research at the intersection of **software security** and *
 
 ## 🔬 Research Highlights
 
-- 📄 **Under review at IEEE TSE** (with researchers at The University of Alabama and Auburn University): a statement-level annotated dataset and behavioral taxonomy for **malicious Python packages**, which improves LLM detection precision by 9% on average.
+- 📄 **Under major revision at IEEE TSE** (with researchers at The University of Alabama and Auburn University): a statement-level annotated dataset and behavioral taxonomy for **malicious Python packages**, which improves LLM detection precision by 9% on average.
 - 🔐 **AutoSecuRe** (sole researcher, ongoing): can an AI agent safely *fix* leaked secrets, not just find them? An autonomous remediation pipeline plus a benchmark of LLM trustworthiness.
 
 👉 **[Full research details, paper and preprint](/research/)** · **[Projects](/projects/)** · **[Experience & Education](/edu/)**
@@ -42,7 +42,7 @@ Alongside this, I do research at the intersection of **software security** and *
 | 🏢 **Now** | **Senior Software Engineer, Ding** (Aug 2026 – present): technical lead and team co-supervisor, mentoring, third-party integrations, legacy .NET modernization |
 | 🛠️ **Experience** | 3+ years in industry (Junior SWE May 2023 – Aug 2026), plus a Samsung R&D internship |
 | 🎓 **Education** | B.Sc. Software Engineering, University of Dhaka; joint 1st by semester GPA in Semesters 6, 7 & 8 |
-| 📄 **Publication** | 1 manuscript under review at IEEE TSE |
+| 📄 **Publication** | 1 manuscript under major revision at IEEE TSE |
 | 🗣️ **IELTS** | 8.0 overall (Academic) |
 | 🏆 **Award** | Best Engineering Team (company-wide), Ding, H1 2026, won by my team, Integrations |
 | 🥇 **Competition** | Top 20 of 234 teams, National Cyber Drill CTF |

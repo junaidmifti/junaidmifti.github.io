@@ -16,7 +16,7 @@ My research aims to automate more of software engineering with AI, and to unders
 
 ### Between the Lines: A Statement-Level Annotated Dataset and Behavioral Taxonomy for Malicious Python Packages
 👥 Ahmed Ryan, **Junaid Mansur Ifti**, Md Erfan, Akond Ashfaque Ur Rahman, [Md Rayhanur Rahman](https://eng.ua.edu/eng-directory/dr-md-rayhanur-rahman/)  
-📅 **2026** · 📰 *Under review at IEEE Transactions on Software Engineering (TSE)* · 🤝 Collaboration with researchers at **The University of Alabama** and **Auburn University** · 📚 6 citations  
+📅 **2026** · 📰 *Under major revision at IEEE Transactions on Software Engineering (TSE)* · 🤝 Collaboration with researchers at **The University of Alabama** and **Auburn University** · 📚 7 citations  
 🔗 [📄 Read the preprint on arXiv](https://arxiv.org/pdf/2512.12559) · [arXiv abstract page](https://arxiv.org/abs/2512.12559)
 
 Existing malicious-package datasets only say *whether* a package is malicious, not *which statements* make it so. This work shifts analysis from binary classification to explainable, behavior-centric detection.
@@ -49,7 +49,7 @@ Existing malicious-package datasets only say *whether* a package is malicious, n
 - 🔐 **Is the secret really gone?** A follow-up scan must find nothing left in plaintext.
 - 🌳 **Is it the right fix?** The code structure is compared with a human-verified solution, so shortcuts and hacks are penalized.
 
-**Where it stands.** The methodology and an end-to-end proof of concept are done. I am now building a multi-language benchmark of vulnerable projects with expert solutions, which will be used to compare different LLMs head to head. Results will be shared once the work is published.
+**Where it stands.** The methodology and an end-to-end proof of concept are done. I am now creating a dataset of vulnerable projects with expert solutions and building a multi-LLM benchmark to compare different models head to head. Results will be shared once the work is published.
 
 ---
 
@@ -72,4 +72,4 @@ Existing malicious-package datasets only say *whether* a package is malicious, n
 ---
 
 ## 🤝 **References**
-Available on request; listed on my [CV](/files/CV_junaid_mansur_ifti.pdf): [Dr. Md Rayhanur Rahman](https://eng.ua.edu/eng-directory/dr-md-rayhanur-rahman/) (The University of Alabama), Dr. Kazi Muheymin-Us-Sakib (Professor and Ex-Director, IIT) and Dr. Ahmedul Kabir (Associate Professor, IIT), University of Dhaka.
+Available on request: [Dr. Md Rayhanur Rahman](https://eng.ua.edu/eng-directory/dr-md-rayhanur-rahman/) (The University of Alabama), Dr. Kazi Muheymin-Us-Sakib (Professor and Former Director, IIT) and Dr. Ahmedul Kabir (Associate Professor, IIT), University of Dhaka.

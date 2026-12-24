@@ -33,7 +33,7 @@ Roles below; projects, papers and results are on the **[Research page](/research
 
 ### 🧑‍🔬 **Independent Researcher** · 📅 February 2026 – Present  
 💼 Research collaboration with **[The University of Alabama](https://eng.ua.edu/eng-directory/dr-md-rayhanur-rahman/)** · Supervised by [Dr. Md Rayhanur Rahman](https://eng.ua.edu/eng-directory/dr-md-rayhanur-rahman/)  
-Software security and LLM evaluation: AutoSecuRe (sole researcher) and a paper under review at IEEE TSE.
+Software security and LLM evaluation: AutoSecuRe (sole researcher) and a paper under major revision at IEEE TSE.
 
 ### 🧑‍🏫 **Undergraduate Researcher** · 📅 2022  
 💼 **[Distributed Systems & Software Engineering Research Group, University of Dhaka](https://dsse.iit.du.ac.bd/)** · Supervised by Dr. Kazi Muheymin-Us-Sakib  
@@ -65,5 +65,5 @@ Machine-learning anomaly detection for web traffic (GAnomaly).
 💼 **[Samsung Research & Development Institute, Bangladesh](https://research.samsung.com/srbd)** (Onsite)  
 📅 **January 2022 – June 2022**
 
-- Contributed to the core **Android codebase (100K+ LOC)** using Kotlin and Java, increasing unit test coverage by **40%**.
+- Contributed to the core **Android codebase (100K+ LOC)** using Kotlin and Java, raising unit test coverage from about **10% to 40%**.
 - Completed as an academic internship (7th semester, 18 credit hours) with **GPA 4.00/4.00**, evaluated on six months of company performance and two university presentations.
